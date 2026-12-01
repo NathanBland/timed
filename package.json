@@ -6,10 +6,10 @@
   "version": "0.0.0",
   "license": "MIT",
   "scripts": {
-    "dev": "poi",
-    "build": "poi build",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "deploy": "gh-pages -d dist",
-    "report": "poi build --bundle-report",
     "serve": "serve dist --single"
   },
   "author": {
@@ -17,16 +17,16 @@
     "email": "nathan.bland@gmail.com"
   },
   "dependencies": {
-    "offline-plugin": "^4.8.0",
     "normalize.css": "^7.0.0",
     "object-assign": "^4.1.1",
-    "promise-polyfill": "^6.0.2"
+    "promise-polyfill": "^6.0.2",
+    "vue": "^3.5.0"
   },
   "devDependencies": {
     "gh-pages": "^2.1.1",
-    "poi": "^9.0.0",
-    "poi-preset-bundle-report": "^2.0.0",
-    "poi-preset-offline": "^9.0.0",
-    "serve": "^7.1.3"
-  }
+    "serve": "^7.1.3",
+    "vite": "^8.4.0",
+    "@vitejs/plugin-vue": "^6.1.0"
+  },
+  "type": "module"
 }

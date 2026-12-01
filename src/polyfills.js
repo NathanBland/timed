@@ -1,5 +1,8 @@
+import Promise from 'promise-polyfill'
+import objectAssign from 'object-assign'
+
 if (!window.Promise) {
-  window.Promise = require('promise-polyfill')
+  window.Promise = Promise
 }
 
-Object.assign = require('object-assign')
+Object.assign = objectAssign
