@@ -1,9 +1,5 @@
-import Vue from 'vue'
+import { createApp } from 'vue'
 import App from './components/App.vue'
 
-Vue.config.productionTip = false
-
-new Vue({
-  el: '#app',
-  render: h => h(App)
-})
+createApp(App).mount('#app')
+import './pwa.js'
