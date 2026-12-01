@@ -17,9 +17,7 @@
     "email": "nathan.bland@gmail.com"
   },
   "dependencies": {
-    "normalize.css": "^7.0.0",
-    "object-assign": "^4.1.1",
-    "promise-polyfill": "^6.0.2",
+    "normalize.css": "^8.0.1",
     "vue": "^3.5.0"
   },
   "devDependencies": {
