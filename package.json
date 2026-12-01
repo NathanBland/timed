@@ -26,5 +26,13 @@
     "vite": "^8.4.0",
     "vite-plugin-pwa": "^2.0.0"
   },
-  "type": "module"
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "workbox-build": {
+      "glob": "^14.0.7"
+    }
+  }
 }
